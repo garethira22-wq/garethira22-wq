@@ -3,7 +3,7 @@
 I’m building a portfolio of authorized penetration-testing lab walkthroughs, documenting the scope, methodology, findings, and lessons learned from each environment.
 
 ## Skills
-- Reconnaissance and enumeration in authorized lab environments
+- Reconnaissance and enumeration
 - Vulnerability analysis
 - Evidence-led technical documentation
 - Clear methodology and defensive takeaways
