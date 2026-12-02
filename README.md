@@ -9,4 +9,4 @@ I’m building a portfolio of authorized penetration-testing lab walkthroughs, d
 - Clear methodology and defensive takeaways
 
 ## Current work
-- Jangow (VulnHub) — walkthrough in progress
+- Jangow (VulnHub) — Completed
